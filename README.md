@@ -406,7 +406,7 @@ Are you looking to:
 
 ---
 
-# Altis Consulting
+# Altis Consulting Group
 
 **Cloud Architecture · Software Architecture · DevOps · AI**
 
